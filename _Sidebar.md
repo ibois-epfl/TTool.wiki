@@ -14,3 +14,7 @@
 ### [TTool Standalone](https://github.com/ibois-epfl/TTool/wiki/Getting-Started#standalone-ttool)
 ### [Calibration File](https://github.com/ibois-epfl/TTool/wiki/Getting-Started#calibration-file)
 ### [Configuration File](https://github.com/ibois-epfl/TTool/wiki/Getting-Started#configuration-file)
+
+## [ML Classifier](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier)
+### [Exporting the model to TTool](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#exporting-the-model-to-ttool)
+### [Changing the classifier architecture](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#changing-the-classifier-architecture)
