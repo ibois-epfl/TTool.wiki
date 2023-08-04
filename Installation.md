@@ -1,4 +1,4 @@
-# Config & Build
+# Building
 ## Dependencies
 (Optional) There are some dependencies that TTool needs. If using Ubuntu, thes commands may be useful if the package has not been installed in the computer.
 ```bash
@@ -25,4 +25,13 @@ Once dependencies are installed, you can build the project with the following co
 # or
 cmake -S . -B build
 cmake --build build
+```
+
+# Install/uninstall
+Install is needed when used TTool as a library for other projects. This will installation allows CMake's `find_package` to find `TTool`
+```bash
+sudo cmake --install build
+```
+```bash
+sudo cmake --build build --target uninstall
 ```
