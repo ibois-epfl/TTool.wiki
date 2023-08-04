@@ -96,7 +96,7 @@ There are other `ttool::standaloneUtils` that might be useful, but not vital for
 
 How to initialize and use them can also be seen in the `main.cc`.
 
-### Calibration file
+## Calibration file
 A calibration file contains the information of the camera device to be used with the TTool.
 This includes the camera image size, camera matrix and distortion coefficients of the camera.
 To obtain this file, please refer to this [link](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html). 
@@ -123,7 +123,7 @@ distortion_coefficients: !!opencv-matrix
             -1.3650724983076233e-02 ]
 ```
 
-### Configuration File
+## Configuration File
 A configuration file contains the information about the View, SLET, Model and Augmented Carpentry configuration.
 The comments indicate where a group of parameters belongs. All the path should be relative to the TTool root folder. (Behind the scene the class `Config` can receive the absolute path to the TTool directory and appends this path to all the path to make them absolute)
 
