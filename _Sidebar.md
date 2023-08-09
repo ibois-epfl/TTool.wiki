@@ -18,3 +18,5 @@
 ## [ML Classifier](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier)
 ### [Exporting the model to TTool](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#exporting-the-model-to-ttool)
 ### [Changing the classifier architecture](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#changing-the-classifier-architecture)
+
+## [Adding New Drill Bit](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Drill-Bit---Toolhead)
