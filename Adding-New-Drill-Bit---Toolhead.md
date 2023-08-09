@@ -105,7 +105,7 @@ Put them to the file named by the tool head and zip it.
 ![screenshot of a zip file contain all the data](media/Adding-New-Drill-Bit---Toolhead/[4]putting.png)
 Upload to [Zenodo](https://zenodo.org/). Specifically we have our dataset publicly available at [TTool-dataset](https://zenodo.org/record/8227732).
 
-# [5] Update CMakeList for automatic downloading
+# [5] Update CMake TToolConfig
 Update the Zenodo link in the [TTool's Config CMake Template](https://github.com/ibois-epfl/TTool/blob/a955639d46378ca363a06ea3d7354185c9713cbc/cmake/TToolConfig.cmake.in#L20) to the latest version, so that TTool has the most updated version of the dataset.
 
 # [6] Congratulation

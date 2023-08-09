@@ -20,3 +20,8 @@
 ### [Changing the classifier architecture](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#changing-the-classifier-architecture)
 
 ## [Adding New Drill Bit](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Drill-Bit---Toolhead)
+### [Obtaining a 3D model from a physical drill bit](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Drill-Bit---Toolhead#1-obtaining-a-3d-model-from-a-physical-drill-bit)
+### [Re-scale](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Drill-Bit---Toolhead#2-re-scale)
+### [Adding metadata (ACIT)](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Drill-Bit---Toolhead#3-adding-metadata-acit)
+### [Publishing to Zenodo](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Drill-Bit---Toolhead#4-putting-everything-together-and-publish-it)
+### [Update CMake TToolConfig](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Drill-Bit---Toolhead#5-update-cmakelist-for-automatic-downloading)
