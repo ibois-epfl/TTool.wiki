@@ -25,3 +25,7 @@
 - [Adding metadata (ACIT)](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool#3-adding-metadata-acit)
 - [Publishing to Zenodo](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool#4-putting-everything-together-and-publish-it)
 - [Update CMake TToolConfig](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool#5-update-cmakelist-for-automatic-downloading)
+
+## [Doxygen Documentation](https://github.com/ibois-epfl/TTool/wiki/Doxygen)
+- [Generating the documentation](https://github.com/ibois-epfl/TTool/wiki/Doxygen#generating-the-documentation)
+- [Opening the documentation](https://github.com/ibois-epfl/TTool/wiki/Doxygen#opening-the-documentation)
