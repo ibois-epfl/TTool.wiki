@@ -1,9 +1,9 @@
-Adding a new drill bit to the TTool, one must concern about 2 modules of the TTool: 1) SLET (Object tracker) and 2) Tool head classifier.
+Adding a new tool to the TTool, one must concern about 2 modules of the TTool: 1) SLET (Object tracker) and 2) Tool head classifier.
 1. 3D model of the object should be added so that the TTool has the access and use it for the tracker.
 2. A new classifier must trained and added to the TTool so that the tool head detection could detect the new tool head [link](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier).
 
-# [1] Obtaining a 3D model from a physical drill bit
-Obtain a 3D model from a physical drill bit could be complicated.
+# [1] Obtaining a 3D model from a physical tool
+Obtain a 3D model from a physical tool could be complicated.
 At IBOIS, we use 2 approaches whether the model is so thin such as the saber saw blade or not.
 
 ## Approach #1: scanning from printer and do the manual extrusion on the blender / rhino
