@@ -1,7 +1,7 @@
 # Run executable
 This script builds and then run the standalone TTool program.
 ```bash
-cmake -S . -B build && cmake --build build && ./build/ttoolexec -c 0 -l "./assets/calibration_orange_A_1280_720_r.yml" -t -s
+cmake -S . -B build -DOPT_BUILD_TTOOL_EXE=ON && cmake --build build && ./build/ttoolexec -c 0 -l "./assets/calibration_orange_A_1280_720_r.yml" -t -s
 ```
 where,
 

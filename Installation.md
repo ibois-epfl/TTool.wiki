@@ -25,6 +25,10 @@ Once dependencies are installed, you can build the project with the following co
 # or
 cmake -S . -B build
 cmake --build build
+
+# or building with TTool Standalone
+cmake -S . -B build -DOPT_BUILD_TTOOL_EXE=ON
+cmake --build build
 ```
 
 # Install/uninstall
