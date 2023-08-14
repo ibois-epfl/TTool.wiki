@@ -86,7 +86,7 @@ To derive these information, we need `toolbase`, `tooltip`, `eattip`, `chucktip`
 ![placing the first two reference points](media/Adding-New-Drill-Bit---Toolhead/[3]adding%20tip%20and%20base.png)
 4. Adding the `eattip` and `chucktip`
 ![adding the eattip and chucktip](media/Adding-New-Drill-Bit---Toolhead/[3]chunk%20eat.png)
-5. Export the mesh in the collection individually as a new obj file [Select the model, then File > Export > Wavefront (obj), select "selection only" and name it to `model`]. This will be the final 3D model of the tool head.
+5. Export the mesh of the tool in the collection individually as a new obj file [Select the model, then File > Export > Wavefront (obj), select "selection only" and name it to `model`]. This will be the final 3D model of the tool head which has the corresponding ACIT information.
 ![export the individual mesh](media/Adding-New-Drill-Bit---Toolhead/[3]model%20export.png)
 6. Create a new file named `metadata.acit` and copy the ACIT metadata to the file. Then, fill in the information you have derived in the "Object Property" > Transform > Location Z. Additionally, adding the `radius` of the tool head. This is the radius of the tool head. In this case, it is 0.02m.
 7. Create another file name 'model.initpose' and give it initial pose of the model. Be careful of the indentation and the spacing. This will be used for automatic "config.yml" generation of the [python script](https://github.com/ibois-epfl/TTool/blob/main/util/load_dataset_2_config.py).
