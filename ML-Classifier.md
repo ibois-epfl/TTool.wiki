@@ -15,10 +15,16 @@ ai/
 ```
 python model_export.py -n 9 -c checkpoints/epoch=41-step=8064.ckpt -o torchscripts/efficientnet.pt
 ```
-For the arguments, `-n` is the number of classes, `-c` is the checkpoint path, `-o` is the output path.
+where,
+
+- `[-n]`: the number of classes
+- `[-c]`: the path to the model checkpoint
+- `[-o]`: the output path of the model in `torchscript` format
+
+
 3. Done! The model is exported to the torchscripts folder. The config.yml is pointing to this folder with the model name `efficientnet.pt`. Now, TTtool will load this model when it is launched.
 
 ## Changing the classifier architecture
 To change the architecture, there are few things to keep in mind
-1. model_export.py will need to load the checkpoint with the right architecture. The conversion to torchscript should remain the same
-2. `ttool::ML::Classifier::Transform` should be changed with respect to what the new architecture expects. This is very crucial, otherwise, you could experience a drastic performance drop from the Python version to the C++ version.
+1. `model_export.py` will need to load the checkpoint with the right architecture. Thus, please import your implemented model class and load them accordingly. The conversion to `torchscript` should remain the same
+2. `ttool::ML::Classifier::Transform` should be changed with respect to what the new architecture expects. This is very crucial, otherwise, you could experience a drastic performance drop from the Python version to the C++ version. For example, we implemented your `Transform` for EffiecientNetV2 classifier according to [PyTorch's python implementation](https://pytorch.org/vision/stable/models/generated/torchvision.models.efficientnet_v2_s.html)
