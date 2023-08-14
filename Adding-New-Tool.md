@@ -4,7 +4,7 @@ Adding a new tool to the TTool, one must concern about 2 modules of the TTool: 1
 
 # [1] Obtaining a 3D model from a physical tool
 Obtain a 3D model from a physical tool could be complicated.
-At IBOIS, we use 2 approaches whether the model is so thin such as the saber saw blade or not.
+At IBOIS, we use 2 approaches depending on whether the model is so thin such as the saber saw blade or not.
 
 ## Approach #1: scanning from printer and do the manual extrusion on the blender / rhino
 We can put the thin tool head on the scanner and acquire 2D image of the tool. Then we could extrude it to the correct thickness. Here is a tutorial how to do so [link](https://www.youtube.com/watch?v=shCZ2zjR5CU)
