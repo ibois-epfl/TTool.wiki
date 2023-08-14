@@ -1,5 +1,5 @@
 # Classifier
-TTool has a embedded ML to classifies the tool head which will automatically change the 3D model accordingly. The classifier is trained and exported in [Torch script](https://pytorch.org/docs/master/jit.html) format.
+TTool has a embedded ML to classify the tool head which will automatically change the 3D model accordingly. The classifier is trained and exported in [Torch script](https://pytorch.org/docs/master/jit.html) format.
 All the source code for training the classifier, as well as exporting it, is in the [ai folder](https://github.com/ibois-epfl/TTool/tree/main/ai).
 
 ## Exporting the model to TTool
