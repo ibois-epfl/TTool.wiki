@@ -19,7 +19,7 @@
 - [Exporting the model to TTool](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#exporting-the-model-to-ttool)
 - [Changing the classifier architecture](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#changing-the-classifier-architecture)
 
-## [Adding New Drill Bit](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool)
+## [Adding New Tool](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool)
 - [Obtaining a 3D model from a physical drill bit](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool#1-obtaining-a-3d-model-from-a-physical-drill-bit)
 - [Re-scale](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool#2-re-scale)
 - [Adding metadata (ACIT)](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool#3-adding-metadata-acit)
