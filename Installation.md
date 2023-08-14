@@ -1,6 +1,6 @@
 # Building
 ## Dependencies
-(Optional) There are some dependencies that TTool needs. If using Ubuntu, thes commands may be useful if the package has not been installed in the computer.
+(Optional) There are some dependencies that TTool needs. If using Ubuntu, these commands may be useful if the package has not been installed in the computer.
 ```bash
 apt-get -y install libopencv-dev
 apt-get -y install libassimp-dev
