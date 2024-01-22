@@ -31,4 +31,19 @@ To change the architecture, there are few things to keep in mind
 
 ## ML Model from TTool‐AI
 
-So now you received
+You've now received the model and labels from the [TTool-AI](https://github.com/ibois-epfl/TTool-ai):
+
+![image](https://github.com/ibois-epfl/TTool-ai/assets/74295705/eeb9ab03-fe95-4be4-86a2-d5cf7e867bc2)
+
+After downloading these files, place them into the following directory:[ai/torchscripts](https://github.com/ibois-epfl/TTool/tree/main/ai/torchscripts)
+
+Your folder structure should look like this:
+
+```
+ai/
+├── torchscripts
+    ├── efficientnet.pt
+    ├── labels.txt
+
+```
+Once you've done this, it's time to rebuild the system. The [classifier.cmake](https://github.com/ibois-epfl/TTool/blob/main/cmake/classifier.cmake) will take the labels from [labels.txt](https://github.com/ibois-epfl/TTool/blob/main/ai/torchscripts/labels.txt) and place them into [assets/config.yml](https://github.com/ibois-epfl/TTool/blob/main/assets/config.yml). After rebuilding, make sure to check that the labels in `labels.txt` and `config.yml` are the same for consistency.
