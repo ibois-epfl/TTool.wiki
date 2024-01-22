@@ -18,6 +18,7 @@
 ## [ML Classifier](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier)
 - [Exporting the model to TTool](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#exporting-the-model-to-ttool)
 - [Changing the classifier architecture](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#changing-the-classifier-architecture)
+- [ML model from TTool-AI](https://github.com/ibois-epfl/TTool/wiki/ML-Classifier#ml-model-from-ttoolai)
 
 ## [Adding New Tool](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool)
 - [Obtaining a 3D model from a physical drill bit](https://github.com/ibois-epfl/TTool/wiki/Adding-New-Tool#1-obtaining-a-3d-model-from-a-physical-drill-bit)
