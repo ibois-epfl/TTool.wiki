@@ -48,4 +48,4 @@ ai/
 ```
 Once you've done this, it's time to rebuild the system. The [classifier.cmake](https://github.com/ibois-epfl/TTool/blob/main/cmake/classifier.cmake) will take the labels from [labels.txt](https://github.com/ibois-epfl/TTool/blob/main/ai/torchscripts/labels.txt) and place them into [assets/config.yml](https://github.com/ibois-epfl/TTool/blob/main/assets/config.yml). After rebuilding, make sure to check that the labels in `labels.txt` and `config.yml` are the same for consistency.
 
-Done! Now, TTtool will load this model when it is launched.
+Done! Now, TTool will load this model when it is launched.
