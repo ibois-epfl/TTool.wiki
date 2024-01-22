@@ -28,3 +28,5 @@ where,
 To change the architecture, there are few things to keep in mind
 1. `model_export.py` will need to load the checkpoint with the right architecture. Thus, please import your implemented model class and load them accordingly. The conversion to `torchscript` should remain the same
 2. `ttool::ML::Classifier::Transform` should be changed with respect to what the new architecture expects. This is very crucial, otherwise, you could experience a drastic performance drop from the Python version to the C++ version. For example, we implemented your `Transform` for EffiecientNetV2 classifier according to [PyTorch's python implementation](https://pytorch.org/vision/stable/models/generated/torchvision.models.efficientnet_v2_s.html)
+
+## ML Model from TTool‐AI
