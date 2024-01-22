@@ -30,3 +30,5 @@ To change the architecture, there are few things to keep in mind
 2. `ttool::ML::Classifier::Transform` should be changed with respect to what the new architecture expects. This is very crucial, otherwise, you could experience a drastic performance drop from the Python version to the C++ version. For example, we implemented your `Transform` for EffiecientNetV2 classifier according to [PyTorch's python implementation](https://pytorch.org/vision/stable/models/generated/torchvision.models.efficientnet_v2_s.html)
 
 ## ML Model from TTool‐AI
+
+So now you received
